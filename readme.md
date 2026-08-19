@@ -1,21 +1,230 @@
-# 💫 About Me:
-Hi, I’m Ayyaz 👋  <br><br>I’m a Senior Mobile Engineer with professional experience building and maintaining production-grade Android and iOS applications.<br><br>I’ve worked on large-scale, business-critical mobile apps, focusing on stability, performance, security, and long-term maintainability. My background includes handling Play Store and App Store releases, CI/CD pipelines, compliance-related issues, and working closely with backend and business teams.<br><br>### What I work with<br>- Android: Kotlin, Java, MVVM, Clean Architecture<br>- iOS: Swift, SwiftUI, MVVM<br>- Mobile CI/CD: GitHub Actions, Azure DevOps, Fastlane<br>- Play Store & App Store submissions, staged rollouts, policy compliance<br>- REST APIs, performance optimization, debugging, and production support<br><br>### What I value<br>- Clean, maintainable code<br>- Predictable and stable delivery<br>- Clear communication with stakeholders<br>- Long-term, sustainable projects<br><br>I’m interested in mobile consulting, enterprise projects, and long-term collaborations where reliability and quality matter.<br>
+# Hi, I'm Ayyaz Talat 👋
 
+### Senior Software Engineer | Full-Stack · Mobile · Backend · SaaS
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/ayyaz-talat-b405b486/) 
+I’m a Senior Software Engineer with 8+ years of experience designing, building, and maintaining production software across **SaaS, web, mobile, backend, and cloud-connected systems**.
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Swift](https://img.shields.io/badge/swift-F54A2A?style=for-the-badge&logo=swift&logoColor=white) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Objective-C](https://img.shields.io/badge/OBJECTIVE--C-%233A95E3.svg?style=for-the-badge&logo=apple&logoColor=white) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white) ![Sentry](https://img.shields.io/badge/sentry-%23362D59.svg?style=for-the-badge&logo=sentry&logoColor=white) ![Testing-Library](https://img.shields.io/badge/-TestingLibrary-%23E33332?style=for-the-badge&logo=testing-library&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=ayyaztalat&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=ayyaztalat&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=ayyaztalat&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+I work across the full product lifecycle — from technical discovery and system architecture to development, integrations, CI/CD, production releases, performance optimization, security, and long-term maintenance.
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=ayyaztalat&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+My experience includes **MERN and MEAN applications, Kotlin/Spring Boot backend systems, native Android and iOS development, REST/GraphQL APIs, payment and subscription systems, databases, and third-party integrations**.
+
+I enjoy solving the engineering problems behind real products: defining clean boundaries, choosing practical architecture, building reliable APIs, integrating complex services, and getting software safely into production.
 
 ---
-[![](https://visitcount.itsvg.in/api?id=ayyaztalat&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🚀 What I Work On
+
+- SaaS platforms and multi-tenant applications
+- MERN & MEAN full-stack development
+- Backend systems and API architecture
+- Native Android and iOS applications
+- Subscription and payment workflows
+- Authentication, authorization, and RBAC
+- REST and GraphQL APIs
+- PostgreSQL and MongoDB data architecture
+- Third-party APIs and SDK integrations
+- AI-enabled product integrations
+- CI/CD and release automation
+- Performance optimization and production reliability
+- Software architecture and technical planning
+
+---
+
+## 🧩 Full-Stack & SaaS
+
+**Frontend**
+- React
+- Angular
+- JavaScript / TypeScript
+- HTML / CSS
+
+**Backend**
+- Node.js
+- Express.js
+- Spring Boot
+- REST APIs
+- GraphQL
+- Webhooks
+- Background processing
+
+**Databases**
+- MongoDB
+- PostgreSQL
+- SQL-based systems
+
+I have experience working with both:
+
+**MERN**
+`MongoDB · Express.js · React · Node.js`
+
+**MEAN**
+`MongoDB · Express.js · Angular · Node.js`
+
+as well as JVM-based backend systems using:
+
+**Kotlin / Java · Spring Boot · PostgreSQL**
+
+---
+
+## 📱 Mobile Engineering
+
+### Android
+
+- Kotlin
+- Java
+- Jetpack Compose
+- Android SDK
+- MVVM
+- Clean Architecture
+- Modular Architecture
+- Coroutines / Flow
+- REST / GraphQL integrations
+- Play Store releases
+
+### iOS
+
+- Swift
+- SwiftUI
+- Objective-C
+- iOS SDK
+- MVVM
+- API / SDK integrations
+- App Store releases
+
+---
+
+## 💳 SaaS, Payments & Integrations
+
+I have experience designing and implementing systems involving:
+
+- Recurring subscriptions
+- One-time payments
+- Payment-provider integrations
+- Webhook processing
+- Billing lifecycle events
+- User entitlements
+- Payment status synchronization
+- Cancellations and renewals
+- Authentication and authorization
+- Role-based access control
+- Third-party APIs and SDKs
+
+For payment-heavy products, I prefer keeping billing and payment concerns isolated from core domain logic so providers, subscription rules, and business requirements can evolve without tightly coupling the entire platform.
+
+---
+
+## 🏗️ Architecture & Engineering
+
+I regularly work with:
+
+- Clean Architecture
+- MVVM
+- Modular systems
+- Domain-driven separation
+- API-first architectures
+- RBAC
+- Secure authentication flows
+- Database modeling
+- Background jobs
+- Event/webhook-driven integrations
+- Caching and performance optimization
+- Automated testing
+- Observability and crash monitoring
+- CI/CD pipelines
+
+My focus is not architecture for architecture's sake — I prefer the simplest design that can reliably support the product's current requirements and expected growth.
+
+---
+
+## 🤖 AI & Product Engineering
+
+I also work with AI-enabled products and engineering workflows, including:
+
+- AI API integrations
+- LLM-powered product features
+- AI-assisted SaaS workflows
+- Automation
+- AI-assisted engineering and code review
+- Data-processing pipelines
+
+---
+
+## ⚙️ DevOps & Delivery
+
+- GitHub Actions
+- GitLab CI/CD
+- Azure DevOps
+- Jenkins
+- Fastlane
+- Docker
+- Firebase
+- Firebase Crashlytics
+- Sentry
+- Automated testing
+- Staged mobile releases
+- Production monitoring
+
+I value automated delivery pipelines where code quality checks, tests, builds, and deployment/release processes are repeatable and measurable.
+
+---
+
+## 🛠️ Technology Stack
+
+### Languages
+
+`Kotlin` `Java` `JavaScript` `TypeScript` `Swift` `C++` `Objective-C`
+
+### Web
+
+`React` `Angular` `Node.js` `Express.js` `HTML` `CSS`
+
+### Backend
+
+`Spring Boot` `Node.js` `Express.js` `REST` `GraphQL`
+
+### Databases
+
+`MongoDB` `PostgreSQL` `SQL`
+
+### Mobile
+
+`Android` `Jetpack Compose` `iOS` `SwiftUI`
+
+### Infrastructure & Delivery
+
+`Docker` `GitHub Actions` `GitLab CI/CD` `Azure DevOps` `Jenkins` `Fastlane`
+
+### Monitoring & Tooling
+
+`Firebase` `Crashlytics` `Sentry` `Postman`
+
+---
+
+## 💼 What I'm Interested In
+
+I'm particularly interested in:
+
+- SaaS product development
+- MERN / MEAN applications
+- Backend and API engineering
+- Mobile + backend platforms
+- AI-enabled products
+- Payment and subscription platforms
+- Software architecture
+- MVP-to-production development
+- Technical consulting
+- Long-term engineering engagements
+
+---
+
+## 🔒 Commercial Work
+
+Most of my professional work is maintained in **private repositories due to client confidentiality and intellectual-property requirements**.
+
+As a result, my public GitHub activity represents only a portion of the production systems and products I have worked on.
+
+---
+
+## 🌐 Connect
+
+[LinkedIn](https://www.linkedin.com/in/ayyaz-talat-b405b486/)
